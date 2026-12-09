@@ -1,0 +1,6 @@
+pandas>=2.0
+matplotlib>=3.7
+requests>=2.31
+truststore>=0.10
+streamlit>=1.40
+plotly>=5.20

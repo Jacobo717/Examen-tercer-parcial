@@ -1,0 +1,16 @@
+# Credenciales locales y secretos de Streamlit
+token.txt
+.streamlit/secrets.toml
+.env
+
+# Entornos y archivos de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Datos de API y archivos derivados
+cache/
+resultados/
+evidencia/
+*.csv
